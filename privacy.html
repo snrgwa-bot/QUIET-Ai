@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — QUIET Ai</title>
-  <meta name="description" content="QUIET Ai privacy policy. No account. Your chats, documents and notes never leave your device. Anonymous usage counts are optional and off by default.">
+  <meta name="description" content="QUIET Ai privacy policy. No account. Your chats, documents and notes stay on your device and are never sent to us. Anonymous usage counts are optional and off by default.">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css?v=6">
 </head>
@@ -18,14 +18,14 @@
 
   <main class="wrap doc">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 7, 2026</p>
+    <p class="updated">Last updated: December 28, 2026</p>
 
-    <div class="callout"><div class="k">The short version</div><div class="v" style="font-size:18px">Your chats, documents, notes and photos never leave your device. There is no account. If you choose to turn on <em>Share anonymous usage</em> (off by default), the app sends anonymous counts such as which features are used, plus crash reports — never anything you write.</div></div>
+    <div class="callout"><div class="k">The short version</div><div class="v" style="font-size:18px">Your chats, documents, notes and photos stay on your device. The one exception is a feature you turn on yourself: if you connect QUIET to LM Studio or Ollama on your own Mac, the chat you send goes to that Mac over your network. Nothing is ever sent to us. There is no account. If you choose to turn on <em>Share anonymous usage</em> (off by default), the app sends anonymous counts such as which features are used, plus crash reports — never anything you write.</div></div>
 
     <p style="margin-top:24px">This policy explains how QUIET Ai ("the app", "we"), developed by Essential Dev Team, handles information. Our App Store privacy label lists <strong>Usage Data</strong> and <strong>Diagnostics</strong>, <strong>not linked to you</strong>. These are collected only if you turn on Share anonymous usage, starting with version 1.3. With it off — the default — nothing is collected.</p>
 
     <h2>What the app does with your information</h2>
-    <p>Everything happens on your device:</p>
+    <p>Everything happens on your device, unless you chat with a model on your Mac (see Connect to Your Mac below):</p>
     <ul>
       <li><strong>Your messages and the AI's replies</strong> are processed by a language model running on your iPhone's processor and stored in the app's private storage on the phone. They are never transmitted to us or to anyone else.</li>
       <li><strong>Photos you attach or take with the camera</strong> are resized and stored in the app's storage on your phone only. From version 1.6.1, the text in a photo (a page, a formula) is read on your device with Apple's on-device text recognition, so models that can't see images can still use it. Nothing from the photo is sent anywhere.</li>
@@ -36,18 +36,21 @@
       <li><strong>Calendar and reminders</strong>: only if you allow it and type @ in a chat, the app reads your next week of events or your open reminders on your device, so the model can answer questions about them. They are not stored by the app or sent anywhere.</li>
       <li><strong>Device information</strong> (chip, memory, free storage, thermal state) is read locally to recommend models that fit. It is displayed to you and not sent anywhere.</li>
       <li><strong>Settings and preferences</strong> are stored on your phone.</li>
+      <li><strong>Connect to Your Mac</strong> (optional, from version 1.7): if you use it, QUIET looks for LM Studio or Ollama on your local network by sending a short request to each address on your Wi-Fi (iOS asks for Local Network permission first). When you chat with a model there, your messages, the earlier messages of that chat, and your About you and notes (if you use them) are sent to that computer, which writes the reply. Only private network addresses are allowed (home or office Wi-Fi, <code>.local</code> names, or your own Tailscale network), never a public internet address, and redirects are refused. The connection is plain HTTP on your network, so use a network you trust. Replies are saved on your phone like any other chat. What LM Studio or Ollama do with requests on your Mac is governed by those apps; QUIET doesn't offer Ollama's cloud models. Nothing is sent to us.</li>
+      <li><strong>Model file checks</strong> (from version 1.7): each downloaded model file is checked on your device for data hidden after the model, and deleted if any is found. Hugging Face search marks well-known uploaders using a list built into the app. Nothing is sent for this.</li>
     </ul>
 
     <h2>The only network connections the app makes</h2>
     <p>The app routes every request of its own through a single allow-list. These are the only destinations it can reach. Apple system services you turn on, such as iCloud Drive backup and the speech model for voice, are handled by iOS under Apple's privacy policy.</p>
     <table>
       <tr><th>Destination</th><th>When</th><th>What is sent</th></tr>
-      <tr><td><code>huggingface.co</code> and its CDN</td><td>When you tap Download on a model, paste a public Hugging Face repository to import, or download the natural voice</td><td>A standard file request. No identifier, account, or chat content. Hugging Face may log the request like any web server; see <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>.</td></tr>
+      <tr><td><code>huggingface.co</code> and its CDN</td><td>When you tap Download on a model, search Hugging Face or paste a public repository to import, or download the natural voice</td><td>A standard file request, or your search words when you search. No identifier, account, or chat content. Hugging Face may log the request like any web server; see <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>.</td></tr>
       <tr><td><code>raw.githubusercontent.com</code></td><td>Only when you tap "Check for new models"</td><td>A request for the model catalog file. Nothing about you.</td></tr>
       <tr><td><code>gqtdmumahcoputhmzkar.supabase.co</code></td><td>Only if you turn on Share anonymous usage (Settings › Privacy)</td><td>Anonymous usage counts and crash reports, described below. Never your messages, replies, documents, notes, photos, or anything you type.</td></tr>
+      <tr><td>Your own Mac (LM Studio or Ollama), private network addresses only</td><td>Only if you use Connect to Your Mac</td><td>The chat you send to a model on your Mac, and a model-list request when looking for your Mac on your network.</td></tr>
       <tr><td>Apple App Store / iTunes</td><td>Checking earlier purchases, and an on-launch check for a newer app version</td><td>Handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</td></tr>
     </table>
-    <p>Settings › Privacy › Network activity shows the number of open connections at any time. After your models are downloaded, the app works fully in airplane mode.</p>
+    <p>Settings › Privacy › Network activity shows the number of open connections at any time. After your models are downloaded, the app works fully in airplane mode (chatting with a model on your Mac needs Wi-Fi).</p>
 
     <h2>Optional anonymous usage data (off by default)</h2>
     <p>From version 1.3 you can turn on <strong>Share anonymous usage</strong> in Settings › Privacy. Nothing is collected until you do, and turning it off stops collection immediately and deletes anything not yet sent.</p>

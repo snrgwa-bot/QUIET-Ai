@@ -1,6 +1,6 @@
 # QUIET Ai
 
-> QUIET Ai is an app for iPhone and iPad that runs open AI models on the device itself. After a model is downloaded it works without internet, there is no account, and chats are not sent to any server. It rates every model against the device's memory before download. It costs $4.99 once on the App Store.
+> QUIET Ai is an app for iPhone and iPad that runs open AI models on the device itself. After a model is downloaded it works without internet, there is no account, and chats are not sent to any server of ours; an optional feature sends them to the user's own Mac running LM Studio or Ollama. It rates every model against the device's memory before download. It costs $4.99 once on the App Store.
 
 - App Store: https://apps.apple.com/app/id6811693842
 - Made by Essential Dev Team. Contact: essentialdevteam@gmail.com
