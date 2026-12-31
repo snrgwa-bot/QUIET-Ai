@@ -23,8 +23,10 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css?v=7">
   <script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
   <header class="site">
     <div class="wrap nav">
       <a class="brand" href="index.html"><span class="mark"></span> QUIET Ai</a>
@@ -44,11 +46,11 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <div class="hero">
       <div class="wrap">
         <div class="hero-stage">
-          <button class="chip-ui c1" data-ui id="chipDevice" type="button" aria-label="Change iPhone">
+          <button class="chip-ui c1" data-ui id="chipDevice" type="button">
             <span><span class="lab">Your iPhone</span><span class="nm2" id="chipDevName">iPhone 16 or 17</span></span>
             <span class="read" id="chipDevGB">8 GB</span>
           </button>
